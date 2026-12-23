@@ -4,6 +4,7 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { useReducedMotion } from "@/lib/motion/use-reduced-motion";
 import { HeroRoutingCards } from "./HeroRoutingCards";
+import { TrustBand } from "./TrustBand";
 import { springGentle, staggerContainer } from "@/lib/motion/presets";
 
 const HeroTravelSky = lazy(() =>
@@ -53,7 +54,7 @@ export function Hero() {
         <HeroTravelSky />
       </Suspense>
 
-      <div className="relative z-[2] container-px mx-auto max-w-7xl w-full py-12 sm:py-16 lg:py-20">
+      <div className="relative z-[2] container-px mx-auto max-w-7xl w-full py-12 sm:py-16 lg:pt-8 lg:pb-24">
         <div className="max-w-3xl text-white lg:max-w-none">
           <div className="max-w-3xl">
             <p className="font-display text-[1.75rem] sm:text-4xl md:text-5xl lg:text-[3.25rem] font-bold leading-[1.12] text-white">
@@ -75,6 +76,8 @@ export function Hero() {
           </div>
 
           <HeroRoutingCards />
+
+          <TrustBand />
         </div>
       </div>
     </section>
